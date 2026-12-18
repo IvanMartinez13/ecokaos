@@ -2695,3 +2695,22 @@ dialog.dialog-panel::backdrop {
     height: 80px;
   }
 }
+
+.music-control {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #52694e;
+  border-radius: 50%;
+  background: #142421;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 3px 14px #0006;
+}
+.music-control:hover { background: #263d34; }
+.music-control:focus-visible { outline: 2px solid #d5efae; outline-offset: 3px; }

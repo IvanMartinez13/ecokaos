@@ -11,6 +11,7 @@ import { Results } from './screens/Results'
 import { InvestigationScreen } from './screens/Investigation'
 import { cityImage, logoImage, mapImage, portraitPath, scenePath } from './assets/paths'
 import { characters } from './data/characters'
+import { BackgroundMusic } from './components/BackgroundMusic'
 
 function ScreenFrame({ children }: { children: ReactNode }) {
   const frame = useRef<HTMLDivElement>(null)
@@ -82,6 +83,7 @@ export default function App() {
     )
   return (
     <MotionConfig reducedMotion="user">
+      <BackgroundMusic />
       <AnimatePresence mode="wait" initial={false}>
         <ScreenFrame key={screen}>{content}</ScreenFrame>
       </AnimatePresence>
