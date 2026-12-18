@@ -1,0 +1,5 @@
+export const logoImage = '/assets/brand/ecokaos.png'
+export const cityImage = '/assets/backgrounds/bahia-verde.webp'
+export const mapImage = '/assets/backgrounds/mapa-bahia.webp'
+export const portraitPath = (index: number) => '/assets/characters/portrait-' + index + '.webp'
+export const scenePath = (index: number) => '/assets/scenarios/scene-' + index + '.webp'
