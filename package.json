@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "npm run build:server && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test tests/*.test.ts"
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build:server": "node scripts/build-server.mjs"
   },
   "dependencies": {
     "@tabler/icons-react": "3.56.0",
@@ -23,7 +24,8 @@
     "@vitejs/plugin-react": "5.1.4",
     "tailwindcss": "4.1.18",
     "typescript": "5.9.3",
-    "vite": "7.3.1"
+    "vite": "7.3.1",
+    "esbuild": "0.27.7"
   },
   "engines": {
     "node": "22.x"

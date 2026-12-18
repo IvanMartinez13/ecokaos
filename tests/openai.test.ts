@@ -151,7 +151,7 @@ test('director accepts exactly three valid alternatives and rejects malformed ou
     mode = 'invalid'
     assert.equal((await call()).status, 502)
     mode = 'fail'
-    assert.equal((await call()).status, 502)
+    assert.equal((await call()).status, 429)
     mode = 'valid'
     assert.equal((await call()).status, 200)
   } finally {

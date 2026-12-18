@@ -1636,6 +1636,7 @@ main {
   gap: 15px;
 }
 .dialog-panel h2 {
+  color: #fff;
   font-size: 24px;
   font-weight: 850;
 }

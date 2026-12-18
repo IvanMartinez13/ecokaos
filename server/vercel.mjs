@@ -1,4 +1,4 @@
-import { createAiHandler } from './openai.mjs'
+import { createAiHandler } from './generated/openai.mjs'
 
 const handler = createAiHandler(
   process.env.OPENAI_API_KEY,
