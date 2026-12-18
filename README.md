@@ -25,6 +25,17 @@ npm test         # Pruebas del motor y persistencia
 
 La instalación inicial necesita acceso al registro de npm. Una vez instalada y cargada, la partida funciona con el servidor local y recursos locales. El modo manual funciona sin servicios externos. La decisión mediante OpenAI requiere una clave y conexión a Internet.
 
+## Publicación en Vercel
+
+1. Importa el repositorio en Vercel. La configuración de `vercel.json` establece Vite, `npm run build` y `dist`. El proyecto utiliza Node.js 22.
+2. En **Settings → Environment Variables**, añade `OPENAI_API_KEY` con tu clave y `OPENAI_MODEL` con `gpt-4.1-mini` (opcional). Selecciona Production y, si lo necesitas, Preview.
+3. Despliega el proyecto. Si cambias variables, vuelve a desplegar para aplicarlas.
+4. Comprueba una decisión y una respuesta del Director IA en la URL publicada.
+
+Las rutas `/api/ai/decision` y `/api/ai/director` se ejecutan como funciones de servidor. La clave permanece en el entorno del servidor. Mantén `.env.local` fuera del repositorio y nunca uses el prefijo `VITE_` para la clave.
+
+Para una publicación abierta al público, configura límites de gasto en OpenAI y protección de solicitudes en Vercel. El límite en memoria de la aplicación es por instancia y no garantiza un límite global entre funciones serverless.
+
 ## Tecnologías
 
 - React y TypeScript para la interfaz y el modelo de datos.
